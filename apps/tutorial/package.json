@@ -1,0 +1,38 @@
+{
+  "name": "@motiadev/tutorial-driver",
+  "version": "1.0.1",
+  "description": "A Tutorial Driver used by Motia",
+  "license": "MIT",
+  "author": "Sergio Marcelino",
+  "homepage": "https://github.com/MotiaDev/tutorial-driver",
+  "bugs": {
+    "url": "https://github.com/MotiaDev/tutorial-driver/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MotiaDev/tutorial-driver.git"
+  },
+  "keywords": [
+    "tutorial",
+    "driver",
+    "motia"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./tutorial.css": "./styles/tutorial.css"
+  },
+  "scripts": {
+    "build": "tsup"
+  },
+  "peerDependencies": {
+    "react": "^19.2.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "motia-tutorial-driver",
+  "version": "1.0.0",
+  "description": "A Tutorial Driver used by Motia",
+  "scripts": {
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "format": "biome format --write .",
+    "format:check": "biome format --check .",
+    "build": "pnpm --filter @motiadev/tutorial-driver build",
+    "dev": "pnpm --filter @motiadev/tutorial-driver dev"
+  },
+  "packageManager": "pnpm@10.11.0",
+  "author": "Sergio Marcelino",
+  "license": "MIT",
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.4",
+    "@types/react": "^19.2.2"
+  }
+}
